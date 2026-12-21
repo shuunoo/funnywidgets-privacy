@@ -1,0 +1,1 @@
+# funnywidgets-privacy
